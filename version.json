@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.13",
+  "versionCode": 16,
+  "versionName": "1.14",
   "apkUrl": "https://github.com/gamez10480-coder/legendarios-app/releases/latest/download/app-carreras.apk",
-  "notes": "Legendarios 1.13: corrección de la sincronización con el reloj — las sesiones que coinciden se fusionan solas con la distancia real del reloj."
+  "notes": "Legendarios 1.14: nuevo modo Correr parejo en caminadora — eliges un solo botón (2 al 10) y corres a esa velocidad toda la sesión, sin cambios de botón."
 }
